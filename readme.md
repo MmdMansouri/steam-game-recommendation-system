@@ -165,6 +165,7 @@ The following example shows the final recommendations generated for **The Witche
 | 446810 | Blossom Tales: The Sleeping King | 3.74 | Action, Adventure |
 | 1824120 | Raia Nova | 0.00 | Action, RPG |
 
+output is combine of novelty similarity 
 ## Project Goals
 
 - Implement content-based game recommendations.
