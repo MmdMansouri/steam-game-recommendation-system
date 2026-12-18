@@ -105,7 +105,7 @@ steam-game-recommendation/
 ### 1. Clone the Repository
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone [<REPOSITORY_URL>](https://github.com/MmdMansouri/steam-game-recommendation-system)
 cd steam-game-recommendation
 ```
 
