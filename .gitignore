@@ -1,0 +1,26 @@
+# Virtual environments
+venv/
+.venv/
+
+# Dataset
+data/
+
+# Generated models and embeddings
+models/
+*.npy
+
+# Generated ranking outputs
+popularity_final/*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+
+# Environment files
+.env
+
+# Jupyter
+.ipynb_checkpoints/

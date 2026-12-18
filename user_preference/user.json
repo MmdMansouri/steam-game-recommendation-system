@@ -1,0 +1,13 @@
+{
+    "user_id": 1001,
+
+    "genres": {
+        "liked": ["Action", "Adventure", "Indie"],
+        "disliked": ["Horror", "Sports"]
+    },
+
+    "price": {
+        "user_revenue": 20,
+        "prefer_Paid": true
+    }
+}
